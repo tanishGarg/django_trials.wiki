@@ -13,6 +13,7 @@
 *  Ability to add/del user.
 
 ______________________________________________
-Day 1 : 13th-04-2018 : Designed basic layout
+Day 1 : 13th-04-2018 : links : 127.0.0.1:8000/smart/(For Site) ; 127.0.0.1:8000/admin/(For admin) ; 127.0.0.1/login/(user login)
+Designed basic layout, created basic admin page- to add/delete user, view/change/store their data, Created basic login page - username, password, lost_password  ;
 Day 2 : 14th-04-2018 :
 
